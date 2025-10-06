@@ -81,6 +81,11 @@ public class BasicMapVaadin extends VerticalLayout {
 ```
 
 
+In some cases adding map directly to `HtmlContainer` or `com.vaadin.flow.component.html.Main` deos not work as expected. 
+In such cases, you can wrap the map in a `com.vaadin.flow.component.orderedlayout.*` or as an example `VerticalLayout`!
+
+
+
 ### 1.2 Adding Markers
 
 ```java
