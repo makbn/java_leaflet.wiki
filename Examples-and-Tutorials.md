@@ -80,6 +80,7 @@ public class BasicMapVaadin extends VerticalLayout {
 }
 ```
 
+
 ### 1.2 Adding Markers
 
 ```java
